@@ -1,19 +1,26 @@
 # comma
 
-Fix grammar in any Mac app with one shortcut. Free, and it lives in your menu bar.
+comma fixes your writing in any Mac app. Select some text, press a shortcut, and the corrected version appears next to your pointer.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="designs/popup-dark.jpg">
-  <img src="designs/popup.jpg" alt="comma correcting a sentence in an email">
-</picture>
+## Fix grammar
 
-## How to use it
+Select a sentence and press **⌃G**. comma crosses out the mistakes and shows the corrections in blue. Press **⌃G** again, or click the popup, to put the fix into your text. Press Esc to leave it as it was.
 
-1. Select some text in any app.
-2. Press **⌃G** to fix the grammar, or **⌃⇧G** to rewrite it.
-3. Press the same keys again, or click the popup, to apply the change. Press Esc to dismiss it.
+![comma correcting a sentence in an email](designs/popup.jpg)
 
-In Settings, you can change the shortcuts and describe how you like to write.
+## Rewrite a sentence
+
+Press **⌃⇧G** instead to make the text clearer, with the same meaning and tone.
+
+comma only checks the text you select, and it skips password fields. If something goes wrong, it tells you and leaves your text alone.
+
+![The popups comma shows for fixes, rewrites and problems](designs/popup-states.jpg)
+
+## Make it write like you
+
+In Settings, describe how you like to write, and comma follows it in every fix and rewrite. You can also change the shortcuts, choose the AI models and have comma open when your Mac starts.
+
+<img src="designs/settings.jpg" alt="The settings window" width="520">
 
 ## Install
 
@@ -26,14 +33,4 @@ cd comma
 open comma.app
 ```
 
-comma asks for your key and for Accessibility access the first time it opens.
-
 The text you select is sent to Groq to be checked. comma keeps no history, and your key is saved only on your Mac.
-
-## Designs
-
-| Logo | Settings |
-| --- | --- |
-| ![The comma logo, a butterfly made of letters](designs/logo.jpg) | ![The settings window](designs/settings.jpg) |
-
-The rest are in the [designs](designs) folder.
