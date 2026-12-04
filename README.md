@@ -28,7 +28,7 @@ open comma.app
 
 comma asks for your key and for Accessibility access the first time it opens.
 
-The text you select is sent to Groq to be checked. comma keeps no history, and your key stays on your Mac.
+The text you select is sent to Groq to be checked. comma keeps no history, and your key is saved only on your Mac.
 
 ## Designs
 
